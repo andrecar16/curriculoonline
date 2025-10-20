@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>André Carneiro — Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon -->
+</head>
+<body>
+  <!-- Cabeçalho com menu fixo -->
+  <header class="site-header">
+    <a class="brand" href="#sobre">André Carneiro</a>
+
+    <!-- Botão hamburger para mobile -->
+    <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SOBRE -->
+   <section id="sobre" class="section container">
+        <div class="sobre-content">
+            
+            <!-- Foto de Perfil (substitua o src com sua imagem) -->
+            <div class="perfil-wrapper">
+            <img src="imagens/perfil.jpg" alt="Foto de Perfil de André Carneiro" class="perfil-img">
+            </div>
+
+            <!-- Informações Pessoais -->
+            <div class="sobre-info">
+            <h1>André Carneiro da Costa</h1>
+            <h3 class="subtitulo">Estudante de Engenharia de Software</h3>
+            <p>
+                Apaixonado por tecnologia, automação e desenvolvimento web. 
+                Busco constantemente aprimorar minhas habilidades e desenvolver soluções funcionais e criativas.
+            </p>
+
+            <p><strong>Hobbies & Interesses:</strong> jogos, fotografia, programação e música.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="section alt container">
+      <h2>Formação</h2>
+      <ul class="education">
+        <li>
+          <strong>Curso:</strong> Bacharelado em Engenharia de Software — <em>Instituição Uninter</em><br />
+          <small>Em formação...</small>
+        </li>
+        <li>
+            <strong>Curso:</strong> Técnico em Informática — <em>Instituição IFPB - Campus Catolé do Rocha</em><br />
+            <small>Ano de Conclusão: 2024</small>
+        </li>
+        <li>
+          <strong>Idiomas:</strong> Português (nativo), Inglês (intermediário).
+        </li>
+        <li>
+          <strong>Outros cursos:</strong> Manutenção em Notebooks, Curso de Sutura  — cursos curtos.
+        </li>
+      </ul>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="section container">
+      <h2>Portfólio</h2>
+      <p>Abaixo alguns trabalhos e links:</p>
+
+      <div class="projects-grid">
+        <article class="project">
+          <h3>Projeto 1</h3>
+          <p>Um pequeno projeto de calculadora</p>
+          <a href="/calculadora/calculadora.html" target="_blank" rel="noopener">Ver projeto</a>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section alt container">
+      <h2>Contato</h2>
+      <p>Preencha o formulário abaixo para enviar uma mensagem.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required />
+          <small class="error" id="err-name" aria-live="polite"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+          <small class="error" id="err-email" aria-live="polite"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <small class="error" id="err-message" aria-live="polite"></small>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit">Enviar</button>
+          <button type="reset" class="secondary">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Modal de confirmação -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Fechar">✕</button>
+      <h3>Mensagem enviada com sucesso!</h3>
+      <p>Obrigado. Sua mensagem foi simulada como enviada.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> André Carneiro — Portfólio</small>
+      <nav class="footer-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
